@@ -54,7 +54,7 @@
 </head>
 <body>
   <main class="card">
-    <h1>Welcome</h1>
+    <h1>Welcome Enter with patients</h1>
     <div class="tabs">
       <button class="tab active" type="button" data-form="login">Login</button>
       <button class="tab" type="button" data-form="signup">Sign Up</button>
